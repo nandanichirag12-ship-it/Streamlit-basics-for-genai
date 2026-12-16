@@ -65,7 +65,7 @@ st.write(f"Conficence score is : {confidence}")
 # Checkbox
 show_details = st.checkbox("Show course details")
 if show_details:
-    st.info("This course prepares you to build python applications for AI.") # st.write bi chale
+    st.info("This course prepares you to build python applications for AI.") # st.write can also work
 
 
 # Radio buttons
@@ -94,7 +94,7 @@ st.write(f"Selected skills : {skills}")
 # Buttons
 but = st.button("Click me!")
 if but:
-    st.success("Button clicked successfully!")  # write bi lakhay
+    st.success("Button clicked successfully!")  # st.write can also work
 
 
 # Form
@@ -138,7 +138,7 @@ uploaded_file =st.file_uploader(
     "Upload a text file",
     type = ["txt"]
 )
-if uploaded_file is not None:   # if uploaded_file: pn chale
+if uploaded_file is not None:   # if uploaded_file: can also work
     content = uploaded_file.read().decode("utf-8")
     st.text_area(f"Uploaded content", content,height=150)
 
